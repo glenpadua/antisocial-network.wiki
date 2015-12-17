@@ -1,9 +1,9 @@
-# Requirements
+## Requirements
 * [MongoDB](https://docs.mongodb.org/v3.0/installation/)
 * [NodeJS](https://nodejs.org/en/download/)
 * [Gulp](http://gulpjs.com/)
 
-# Steps
+## Steps
 1. Install [MongoDB](https://docs.mongodb.org/v3.0/installation/) for your platform.
 2. Install [NodeJS](https://nodejs.org/en/download/) for your platform.
 3. Run `npm install --save gulp` to install gulp globally.
