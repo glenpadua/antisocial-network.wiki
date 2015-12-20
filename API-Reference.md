@@ -99,8 +99,6 @@ Get all posts of user with username
 
 ***
 
-***
-
 ### GET /api/posts/:post_id
 
 Get individual post
@@ -108,8 +106,6 @@ Get individual post
 **Params**
 
 **post_id** _required_ 
-
-***
 
 ***
 
