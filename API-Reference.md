@@ -121,11 +121,64 @@ Delete a post
 
 ### PUT /api/posts/:post_id/like
 
-Delete a post
+Like a post
 
 **Params**
 
 **post_id** _required_ 
+
+***
+
+### PUT /api/posts/:post_id/unlike
+
+Unlike a post
+
+**Params**
+
+**post_id** _required_ 
+
+***
+### GET /api/posts/:post_id/likes
+
+Get all users who have liked the post
+
+**Params**
+
+**post_id** _required_ 
+
+***
+
+### POST /api/posts/:post_id/comments
+
+Add a comment to a post
+
+**Params**
+
+**description** _required_
+
+**post_id** _required_ 
+
+***
+
+### GET /api/posts/:post_id/comments
+
+Get all comments of a post
+
+**Params**
+
+**post_id** _required_ 
+
+***
+
+### PUT /api/posts/:post_id/comments/:comment_id/like
+
+Like a comment
+
+**Params**
+
+**post_id** _required_ 
+
+**comment_id** _required_ 
 
 ***
 
