@@ -14,6 +14,7 @@ The front end is built with [AngularJS](https://angularjs.org/) using the API cr
 We store the JWT given by the Back end in the browser's local storage and it is sent along with every request sent to the server to authenticate the user. [Bootstrap](http://getbootstrap.com/) is being used for quick styling and will be accompanied by [SASS](http://sass-lang.com/) in a bit. 
 
 ## TO DO
+* Comments and Unlike for Posts and in a view with multiple posts.
 * Better Styling
 * Unit Testing
 * Gulp and Bower for dependencies
